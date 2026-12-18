@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "Your Smart Path to Better Learning. AI-powered study planner, exam countdown tracker, and adaptive timetable generator for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
